@@ -1,0 +1,393 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cytus II local acceptance report (private by default)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source",
+    "target",
+    "same_device",
+    "checks",
+    "overall_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "version"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "android_taptap",
+            "android_play",
+            "ios_sideload",
+            "ios_appstore"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "os_major": {
+          "type": "string"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "version"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "android_taptap",
+            "android_play",
+            "ios_sideload",
+            "ios_appstore"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "os_major": {
+          "type": "string"
+        }
+      }
+    },
+    "same_device": {
+      "type": "boolean"
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "backup",
+        "structure",
+        "local_progress",
+        "restart",
+        "self_save",
+        "cloud_switch",
+        "cloud_upload",
+        "cloud_asset_identity",
+        "cross_device_restore"
+      ],
+      "properties": {
+        "backup": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "structure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "local_progress": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "restart": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "self_save": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "cloud_switch": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "cloud_upload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "cloud_asset_identity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        },
+        "cross_device_restore": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "evidence",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "blocked",
+                "not_tested",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "observed",
+                "reported",
+                "synthetic",
+                "hypothesis",
+                "not_tested"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 1000
+            }
+          }
+        }
+      }
+    },
+    "overall_status": {
+      "enum": [
+        "pass",
+        "fail",
+        "blocked",
+        "not_tested",
+        "not_applicable"
+      ]
+    }
+  }
+}

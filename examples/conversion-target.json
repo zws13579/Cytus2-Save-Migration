@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "platform": "ios_appstore",
+  "version": "example-b",
+  "coverage": "observed_subset",
+  "records": [
+    {
+      "id": "t",
+      "kind": "chart_score",
+      "semantic_status": "observed",
+      "record": {
+        "score": 100,
+        "grade": "B"
+      }
+    },
+    {
+      "id": "extra",
+      "kind": "unknown",
+      "semantic_status": "observed",
+      "record": {
+        "opaque": "keep"
+      }
+    }
+  ]
+}

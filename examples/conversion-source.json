@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "platform": "android_play",
+  "version": "example-a",
+  "coverage": "observed_subset",
+  "records": [
+    {
+      "id": "s",
+      "kind": "chart_score",
+      "semantic_status": "observed",
+      "record": {
+        "score": 200,
+        "grade": "A"
+      }
+    }
+  ]
+}

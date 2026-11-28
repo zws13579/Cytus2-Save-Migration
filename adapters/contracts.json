@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "contract_status": "read_adapter_implemented_import_design_only",
+  "operations": [
+    "inspect",
+    "describe_progress",
+    "validate_mapping",
+    "plan_import",
+    "validate_result"
+  ],
+  "platforms": {
+    "android_taptap": {
+      "public_import_implemented": false,
+      "source_access_status": "requires_current_environment_verification"
+    },
+    "android_play": {
+      "public_import_implemented": false,
+      "source_access_status": "requires_current_environment_verification"
+    },
+    "ios_sideload": {
+      "public_import_implemented": false,
+      "source_access_status": "requires_current_environment_verification"
+    },
+    "ios_appstore": {
+      "public_import_implemented": false,
+      "source_access_status": "requires_current_environment_verification"
+    }
+  },
+  "mapping_policy": {
+    "unknown_field": "preserve_target",
+    "identity": "preserve_target",
+    "purchase_entitlement": "not_migrated",
+    "currency": "not_modified",
+    "unknown_version": "block_manual_import"
+  },
+  "evidence_required": [
+    "version_scope",
+    "source_baseline",
+    "target_baseline",
+    "mapping_review",
+    "user_confirmation",
+    "local_progress",
+    "restart",
+    "self_save"
+  ],
+  "shared_read_adapter": "tools.export_adapter",
+  "score_conflict_review": "tools.reconcile_scores",
+  "normalized_conversion_planner": "tools.plan_conversion"
+}

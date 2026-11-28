@@ -1,0 +1,9 @@
+{
+  "mappings": [
+    {
+      "source": {"chart": "SYNTHETIC-A", "difficulty": "EASY"},
+      "target": {"chart": "SYNTHETIC-A", "difficulty": "EASY"},
+      "relationship": "confirmed_same_chart"
+    }
+  ]
+}

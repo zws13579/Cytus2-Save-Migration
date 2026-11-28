@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source": {
+    "platform": "android_taptap",
+    "version": "unknown"
+  },
+  "target": {
+    "platform": "ios_appstore",
+    "version": "unknown"
+  },
+  "same_device": false,
+  "checks": {
+    "backup": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "structure": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "local_progress": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "restart": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "self_save": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "cloud_switch": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "cloud_upload": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "cloud_asset_identity": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    },
+    "cross_device_restore": {
+      "status": "not_tested",
+      "evidence": "not_tested",
+      "note": "Example only; replace after observation."
+    }
+  },
+  "overall_status": "blocked"
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "purpose": "technical_reference",
+  "entry": "knowledge/technical/README.md",
+  "modules": [
+    {
+      "id": "container_integrity",
+      "path": "knowledge/technical/container-integrity.md",
+      "triggers": [
+        "layout_change",
+        "signature_check"
+      ]
+    },
+    {
+      "id": "key_lifecycle",
+      "path": "knowledge/technical/key-lifecycle.md",
+      "triggers": [
+        "signature_check",
+        "layout_change",
+        "parse_failure",
+        "adapter_design",
+        "target_import_missing"
+      ]
+    },
+    {
+      "id": "bson_semantics",
+      "path": "knowledge/technical/bson-semantics.md",
+      "triggers": [
+        "parse_failure",
+        "type_change"
+      ]
+    },
+    {
+      "id": "progress_mapping",
+      "path": "knowledge/technical/progress-mapping.md",
+      "triggers": [
+        "unknown_direction",
+        "semantic_mismatch",
+        "score_conflict"
+      ]
+    },
+    {
+      "id": "platform_boundaries",
+      "path": "knowledge/technical/platform-boundaries.md",
+      "triggers": [
+        "unknown_direction",
+        "target_import_missing"
+      ]
+    },
+    {
+      "id": "cloud_evidence",
+      "path": "knowledge/technical/cloud-evidence.md",
+      "triggers": [
+        "cloud_mismatch",
+        "authentication_failure",
+        "restore_question"
+      ]
+    },
+    {
+      "id": "conversion_plan",
+      "path": "adapters/conversion-plan.md",
+      "triggers": [
+        "mapping_review",
+        "adapter_design"
+      ]
+    },
+    {
+      "id": "normalized_observations",
+      "path": "adapters/normalized-observations.md",
+      "triggers": [
+        "mapping_review",
+        "adapter_design",
+        "score_conflict"
+      ]
+    },
+    {
+      "id": "worked_example",
+      "path": "knowledge/technical/worked-example.md",
+      "triggers": [
+        "adapter_design",
+        "semantic_mismatch",
+        "unknown_direction",
+        "mapping_review"
+      ]
+    },
+    {
+      "id": "bson_observation",
+      "path": "adapters/bson-observation.md",
+      "triggers": [
+        "adapter_design",
+        "semantic_mismatch",
+        "mapping_review"
+      ]
+    },
+    {
+      "id": "route_reconstruction",
+      "path": "knowledge/technical/route-reconstruction.md",
+      "triggers": [
+        "unknown_direction",
+        "target_import_missing",
+        "adapter_design",
+        "parse_failure"
+      ]
+    },
+    {
+      "id": "practical_agent_guide",
+      "path": "workflows/agent-guide.md",
+      "triggers": [
+        "unknown_direction",
+        "target_import_missing",
+        "adapter_design",
+        "restore_question"
+      ]
+    }
+  ],
+  "version_guarantee": false,
+  "grants_import_capability": false,
+  "includes_private_cases": false
+}

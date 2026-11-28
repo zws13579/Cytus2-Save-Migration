@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "platforms": {
+    "android_taptap": "Android TapTap 国服",
+    "android_play": "Android Google Play 国际版",
+    "ios_sideload": "iOS 侧载测试环境",
+    "ios_appstore": "iOS App Store 正版"
+  },
+  "routes": [
+    {
+      "source": "android_taptap",
+      "target": "android_taptap",
+      "scope": "cross_device",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_taptap",
+      "target": "android_play",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_taptap",
+      "target": "ios_sideload",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_taptap",
+      "target": "ios_appstore",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_play",
+      "target": "android_taptap",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_play",
+      "target": "android_play",
+      "scope": "cross_device",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_play",
+      "target": "ios_sideload",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "android_play",
+      "target": "ios_appstore",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_sideload",
+      "target": "android_taptap",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_sideload",
+      "target": "android_play",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_sideload",
+      "target": "ios_sideload",
+      "scope": "cross_device",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_sideload",
+      "target": "ios_appstore",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_appstore",
+      "target": "android_taptap",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_appstore",
+      "target": "android_play",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_appstore",
+      "target": "ios_sideload",
+      "scope": "cross_channel_or_platform",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    },
+    {
+      "source": "ios_appstore",
+      "target": "ios_appstore",
+      "scope": "cross_device",
+      "status": "unverified",
+      "source_version": null,
+      "target_version": null,
+      "evidence": null,
+      "adapter_available": false
+    }
+  ],
+  "notes": "公开矩阵仅列候选方向；未收录可独立审查的版本级公开实机证据。unverified 不等于不可行。私人材料不用于自动晋级。",
+  "historical_chains": []
+}

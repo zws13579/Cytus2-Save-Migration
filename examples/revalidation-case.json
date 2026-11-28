@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "goal": "plan",
+  "official_route": "unknown",
+  "checks": {
+    "environment": "unknown",
+    "export_recovery": "unknown",
+    "tool_runtime": "unknown",
+    "framing": "unknown",
+    "public_integrity": "unknown",
+    "content": "unknown",
+    "mapping": "unknown",
+    "target_interface": "unknown",
+    "local_acceptance": "unknown",
+    "cloud_upload": "unknown",
+    "cloud_identity": "unknown",
+    "cross_device_restore": "unknown"
+  },
+  "transfer_observed": false
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "platform": "android_taptap",
+    "version": "unknown"
+  },
+  "target": {
+    "platform": "ios_appstore",
+    "version": "unknown"
+  },
+  "own_save": false,
+  "same_device": false,
+  "official_route": "unknown",
+  "source_baseline": "unknown",
+  "target_baseline": "unknown",
+  "source_recovery": "unknown",
+  "target_recovery": "unknown",
+  "overwrite_confirmed": false,
+  "official_transfer": "unknown",
+  "local_progress": "unknown",
+  "restart": "unknown",
+  "self_save": "unknown",
+  "cloud_goal": true,
+  "cloud_switch": "unknown",
+  "cloud_upload": "unknown",
+  "incident": "none"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "available": [
+    "route_planning",
+    "backup_hash",
+    "zip_crc",
+    "outer_structure_check",
+    "acceptance_documentation",
+    "declared_checkpoint_evaluation",
+    "independent_file_copy_comparison",
+    "observed_score_subset_comparison",
+    "verified_private_backup_creation",
+    "existing_plaintext_bson_field_review",
+    "supplied_public_key_signature_verification",
+    "acceptance_report_consistency_validation",
+    "raw_or_zip_read_adapter",
+    "private_backup_manifest_recheck",
+    "explicit_chart_mapping_conflict_review"
+  ],
+  "not_implemented": [
+    "platform_import",
+    "save_decryption",
+    "save_signing",
+    "automatic_cloud_restore"
+  ],
+  "potential_prerequisites": {
+    "android": "authorized game file access; availability varies",
+    "ios_sideload": "authorized guest file access",
+    "ios_appstore": "authorized game file access and independently validated target-compatible import capability"
+  }
+}

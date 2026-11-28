@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "candidates": [
+    {"id": "candidate_a", "prefix_hex": "ab", "header_bytes": 4, "trailer_bytes": 8, "alignment": 4, "min_payload_bytes": 4},
+    {"id": "candidate_b", "prefix_hex": "ab", "header_bytes": 4, "trailer_bytes": 8, "alignment": 8, "min_payload_bytes": 8}
+  ],
+  "samples": [
+    {"path": "normal-copy-a.bin", "role": "normal"},
+    {"path": "normal-copy-b.bin", "role": "normal"},
+    {"path": "synthetic-invalid.bin", "role": "structural_negative"}
+  ]
+}

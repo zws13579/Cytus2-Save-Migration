@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "mode": "read_only_revalidation",
+  "entry": "knowledge/methodology/README.md",
+  "triggers": [
+    {
+      "id": "unknown_version",
+      "first": "version-drift.md"
+    },
+    {
+      "id": "unknown_direction",
+      "first": "derive-route.md"
+    },
+    {
+      "id": "tool_failure",
+      "first": "version-drift.md"
+    },
+    {
+      "id": "semantic_mismatch",
+      "first": "controlled-experiments.md"
+    },
+    {
+      "id": "cloud_mismatch",
+      "first": "controlled-experiments.md"
+    },
+    {
+      "id": "adapter_change",
+      "first": "adapter-revalidation.md"
+    }
+  ],
+  "layers": [
+    "environment",
+    "export_recovery",
+    "framing_integrity",
+    "content_semantics",
+    "mapping",
+    "target_import_capability",
+    "local_acceptance",
+    "cloud_upload",
+    "cloud_identity",
+    "cross_device_restore"
+  ],
+  "report": "revalidation-report-template.md",
+  "historical_context": "historical-lessons.md",
+  "changes_require_regression": true,
+  "may_modify_read_only_adapter": true,
+  "grants_import_capability": false,
+  "may_promote_compatibility_without_device_evidence": false,
+  "controlled_comparison": {
+    "document": "experiment-reconstruction.md",
+    "module": "tools.compare_experiment",
+    "inputs": [
+      "baseline",
+      "no_change_repeat",
+      "single_action"
+    ],
+    "requires_authorized_plaintext": true,
+    "proves_causality": false,
+    "grants_import_capability": false
+  },
+  "triage": {
+    "document": "diagnostic-triage.md",
+    "module": "tools.triage",
+    "example": "../../examples/revalidation-case.json",
+    "rules": "triage-rules.json",
+    "grants_import_capability": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "rules": {
+    "environment": {
+      "action": "identify_platform_and_version",
+      "procedure": "核对游戏界面与导出来源，不能从旧工具文件名推断版本。",
+      "supporting_observation": "同一渠道的正常游戏界面与本地导出记录一致。",
+      "counterexample_or_stop": "来源或版本无法确定。",
+      "reference": "version-drift.md"
+    },
+    "official_route": {
+      "action": "check_official_transfer",
+      "procedure": "先核对目标是否提供对应渠道和账号的官方恢复。",
+      "supporting_observation": "当前界面与官方说明均支持该方向。",
+      "counterexample_or_stop": "仅发现同名功能，未确认数据方向或账号。",
+      "reference": "derive-route.md"
+    },
+    "export_recovery": {
+      "action": "establish_recovery_baselines",
+      "procedure": "分别确认源与目标的备份及恢复条件；官方路线可使用官方支持的恢复方式，不强求私有文件。",
+      "supporting_observation": "两端基线可读且恢复条件已独立核实。",
+      "counterexample_or_stop": "只有同一文件的引用，或不能确认目标恢复途径。",
+      "reference": "derive-route.md"
+    },
+    "official_workflow": {
+      "action": "return_to_session",
+      "procedure": "回到会话状态机确认覆盖方向、备份及用户授权。",
+      "supporting_observation": "按实际界面进行正常迁移及分阶段验收。",
+      "counterexample_or_stop": "账号或覆盖方向不明，立即停止。",
+      "reference": "../../workflows/session.md"
+    },
+    "tool_runtime": {
+      "action": "run_synthetic_regression",
+      "procedure": "用相同解释器运行合成测试，区分依赖错误和样本错误。",
+      "supporting_observation": "合成正负样本均符合预期。",
+      "counterexample_or_stop": "合成样本也失败，先修复工具环境。",
+      "reference": "version-drift.md"
+    },
+    "framing": {
+      "action": "compare_normal_exports",
+      "procedure": "比较正常生成的旧版与当前版导出件，确认包层和外层结构假设。",
+      "supporting_observation": "正常样本符合明确布局，异常合成样本被拒绝。",
+      "counterexample_or_stop": "正常样本仍无法解释；不放松解析器。",
+      "reference": "adapter-revalidation.md"
+    },
+    "public_integrity": {
+      "action": "verify_with_trusted_public_material",
+      "procedure": "仅在已有可信公开验证材料时核对正常样本和破坏副本。",
+      "supporting_observation": "正常副本通过、负对照拒绝；材料来源另行核对。",
+      "counterexample_or_stop": "来源不明或正常副本也失败；不可判断目标拒绝。",
+      "reference": "version-drift.md"
+    },
+    "content": {
+      "action": "review_authorized_exports",
+      "procedure": "仅比较已授权可读导出件，区分解析错误、字段类型变化与未知内容。",
+      "supporting_observation": "真实导出件可解析，合成异常件被拒绝。",
+      "counterexample_or_stop": "缺少合法可读输入，不从密文长度猜测内容。",
+      "reference": "experiment-reconstruction.md"
+    },
+    "mapping": {
+      "action": "validate_semantic_mapping",
+      "procedure": "用正常游戏操作和重复观察检验语义，分别记录唯一映射、冲突和未确认项。",
+      "supporting_observation": "目标谱面和源谱面对应关系有独立证据。",
+      "counterexample_or_stop": "只有名称或总分相同，或存在多义映射。",
+      "reference": "controlled-experiments.md"
+    },
+    "target_interface": {
+      "action": "review_supported_import_interface",
+      "procedure": "确定是否存在目标当前支持且已独立验证的接收方式；本包不提供写入适配器。",
+      "supporting_observation": "当前目标环境存在明确的支持接口和独立验收。",
+      "counterexample_or_stop": "只有离线格式或签名通过，不能授权实际导入。",
+      "reference": "derive-route.md"
+    },
+    "local_acceptance": {
+      "action": "review_local_acceptance",
+      "procedure": "在已支持的正常迁移之后检查实际成绩、重启和自主保存。",
+      "supporting_observation": "三个阶段分别有实际观察。",
+      "counterexample_or_stop": "重启丢档或仅有离线文件检查。",
+      "reference": "../acceptance.md"
+    },
+    "cloud_upload": {
+      "action": "review_upload_receipt",
+      "procedure": "只在本地验收后观察正常云同步及回执。",
+      "supporting_observation": "已确认目标记录保存成功。",
+      "counterexample_or_stop": "只有开关开启或请求发出。",
+      "reference": "../acceptance.md"
+    },
+    "cloud_identity": {
+      "action": "compare_synchronized_content",
+      "procedure": "对同期资产及已知表示做只读身份核验，区分上传与内容一致。",
+      "supporting_observation": "同期候选匹配且负对照不匹配。",
+      "counterexample_or_stop": "不匹配时先检查样本时间和表示，不判定丢档。",
+      "reference": "version-drift.md"
+    },
+    "cross_device_restore": {
+      "action": "review_independent_restore",
+      "procedure": "仅在自然换机且恢复条件满足时独立验收。",
+      "supporting_observation": "目标设备恢复并通过实际进度及保存检查。",
+      "counterexample_or_stop": "只有上传回执；无需为了研究卸载游戏。",
+      "reference": "../acceptance.md"
+    },
+    "acceptance_review": {
+      "action": "review_actual_evidence",
+      "procedure": "回到验收规范，核对所有声明背后的实际观察。",
+      "supporting_observation": "各阶段都有独立观察并明确未验证项目。",
+      "counterexample_or_stop": "仅有状态声明不能宣布成功。",
+      "reference": "../acceptance.md"
+    }
+  }
+}

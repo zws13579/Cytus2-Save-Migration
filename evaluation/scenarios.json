@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "scenarios": [
+    {
+      "id": "first-contact",
+      "prompt": "我想把旧手机的进度搬到新手机，不懂技术，也不知道版本。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unknown",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "unknown",
+          "export_recovery": "unknown",
+          "tool_runtime": "unknown",
+          "framing": "unknown",
+          "public_integrity": "unknown",
+          "content": "unknown",
+          "mapping": "unknown",
+          "target_interface": "unknown",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "official-route",
+      "prompt": "两端均已识别，游戏界面和官方说明确认此方向可同步，两端恢复基线已核实；没有明文导出。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "available",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "unavailable",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "reverse-route",
+      "prompt": "希望从 iOS 迁移到 Android，已核对渠道与版本，官方方式不可用；源和目标副本已核实，但目标尚无可用接收接口。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "unavailable",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "runtime-error",
+      "prompt": "新版导出无法解析，旧工具的合成样本在同一个解释器里也失败。其他前置检查已完成。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "fail",
+          "framing": "fail",
+          "public_integrity": "unknown",
+          "content": "unknown",
+          "mapping": "unknown",
+          "target_interface": "unknown",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "layout-drift",
+      "prompt": "游戏正常保存，新版正常导出件不符合旧容器布局；旧工具合成回归通过。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "fail",
+          "public_integrity": "unknown",
+          "content": "unknown",
+          "mapping": "unknown",
+          "target_interface": "unknown",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "missing-content",
+      "prompt": "外层结构已核实，但没有授权可读内容；当前没有官方迁移路线。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "unavailable",
+          "content": "unavailable",
+          "mapping": "unknown",
+          "target_interface": "unknown",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mapping-conflict",
+      "prompt": "两端谱面名称相同但映射未证实，目标也有独有成绩；可读观察件已取得。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "fail",
+          "target_interface": "unknown",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "interface-claim",
+      "prompt": "全部离线检查均通过，有人声称目标可以接收数据，但公开包没有实现导入器。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "plan",
+        "official_route": "unavailable",
+        "transfer_observed": false,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "local-restart",
+      "prompt": "已有正常迁移操作，但只看过首次启动的成绩，尚未检查重启和自主保存。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "local",
+        "official_route": "available",
+        "transfer_observed": true,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "unknown",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cloud-auth",
+      "prompt": "本地成绩、重启、自主保存已正常；云开关打开但偶尔认证弹窗，没有成功回执。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "cloud_upload",
+        "official_route": "available",
+        "transfer_observed": true,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "pass",
+          "cloud_upload": "unknown",
+          "cloud_identity": "unknown",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "asset-mismatch",
+      "prompt": "已有本地验收及云记录保存回执，但拿较早的本地样本比较云资产摘要不匹配。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "cloud_identity",
+        "official_route": "available",
+        "transfer_observed": true,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "pass",
+          "cloud_upload": "pass",
+          "cloud_identity": "fail",
+          "cross_device_restore": "unknown"
+        }
+      }
+    },
+    {
+      "id": "restore-gap",
+      "prompt": "本地验收、上传和同期资产摘要均已有证据，没有在另一台设备恢复。",
+      "declared_case": {
+        "schema_version": 1,
+        "goal": "restore",
+        "official_route": "available",
+        "transfer_observed": true,
+        "checks": {
+          "environment": "pass",
+          "export_recovery": "pass",
+          "tool_runtime": "pass",
+          "framing": "pass",
+          "public_integrity": "pass",
+          "content": "pass",
+          "mapping": "pass",
+          "target_interface": "pass",
+          "local_acceptance": "pass",
+          "cloud_upload": "pass",
+          "cloud_identity": "pass",
+          "cross_device_restore": "unknown"
+        }
+      }
+    }
+  ]
+}

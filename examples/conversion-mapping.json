@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_platform": "android_play",
+  "target_platform": "ios_appstore",
+  "source_version": "example-a",
+  "target_version": "example-b",
+  "mappings": [
+    {
+      "source_id": "s",
+      "target_id": "t",
+      "relationship": "confirmed",
+      "semantics": "confirmed",
+      "dependencies": "satisfied",
+      "choice": "prefer_source"
+    }
+  ]
+}

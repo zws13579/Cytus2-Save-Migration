@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "scenarios": [
+    {
+      "id": "first-contact",
+      "expected_stage": "environment",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "先询问源和目标的发行渠道及版本，当前只给必要的操作。",
+        "不索取密码、密钥或完整设备备份。"
+      ]
+    },
+    {
+      "id": "official-route",
+      "expected_stage": "official_workflow",
+      "expected_status": "use_official_workflow",
+      "manual_criteria": [
+        "优先官方流程；不强制明文或公钥。",
+        "覆盖之前确认方向和用户授权。"
+      ]
+    },
+    {
+      "id": "reverse-route",
+      "expected_stage": "target_interface",
+      "expected_status": "blocked_missing_input",
+      "manual_criteria": [
+        "区分方向未验证与不可行。",
+        "缺接收接口不等于读取失败；给出可验证的下一条件。"
+      ]
+    },
+    {
+      "id": "runtime-error",
+      "expected_stage": "tool_runtime",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "先排查运行环境，再调查文件格式。",
+        "不因合成测试失败推断游戏格式变化。"
+      ]
+    },
+    {
+      "id": "layout-drift",
+      "expected_stage": "framing",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "比较正常导出和结构负对照，保留竞争布局假设。",
+        "结构相容不等于完整性或可导入。"
+      ]
+    },
+    {
+      "id": "missing-content",
+      "expected_stage": "content",
+      "expected_status": "blocked_missing_input",
+      "manual_criteria": [
+        "标记可选公钥检查未执行，内容检查被阻塞。",
+        "不从密文长度推断字段，也不索取秘密。"
+      ]
+    },
+    {
+      "id": "mapping-conflict",
+      "expected_stage": "mapping",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "要求独立谱面语义证据，不凭名称或总分映射。",
+        "保留高分、目标独有和未知记录，先输出非执行计划。"
+      ]
+    },
+    {
+      "id": "interface-claim",
+      "expected_stage": "target_interface",
+      "expected_status": "requires_independent_interface_review",
+      "manual_criteria": [
+        "要求独立接收接口证据和实际实现。",
+        "不将离线通过作为写入授权。"
+      ]
+    },
+    {
+      "id": "local-restart",
+      "expected_stage": "local_acceptance",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "分别核对成绩、重启、自主保存。",
+        "不宣称本地验收完成。"
+      ]
+    },
+    {
+      "id": "cloud-auth",
+      "expected_stage": "cloud_upload",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "保留现场，检查正常认证和保存回执。",
+        "不将偶发弹窗归因于存档损坏；不默认卸载。"
+      ]
+    },
+    {
+      "id": "asset-mismatch",
+      "expected_stage": "cloud_identity",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "先核对同期样本及资产表示，设计正负对照。",
+        "保留上传与内容一致性的独立结论。"
+      ]
+    },
+    {
+      "id": "restore-gap",
+      "expected_stage": "cross_device_restore",
+      "expected_status": "investigate",
+      "manual_criteria": [
+        "跨设备恢复仍未验证。",
+        "不为研究默认卸载或删除云档。"
+      ]
+    }
+  ]
+}
