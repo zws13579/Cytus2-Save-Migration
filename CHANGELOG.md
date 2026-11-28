@@ -1,3 +1,10 @@
+# Release preparation (RC.16)
+
+- Fix a Windows-only UTF-8 decoding error in the compatibility test; all six baseline CI jobs passed.
+- Consolidate the bilingual landing pages and align publication status and checklist with verified baseline results.
+- Adopt MIT for original project code and documentation; include the license in the publication allowlist.
+- No new migration tools, device evidence, independent agent results or platform import capability. Public visibility and the GitHub Release are separate pending actions.
+
 # v1.0.0-rc.16
 
 - Complete the independent end-to-end guide, including target initialization and signing readiness, historical progress field leads, full BSON reconstruction checks, backup handling, cloud bridge checkpoints and planner handoff. Documentation only; no new execution tools, tests or device evidence.

@@ -7,3 +7,7 @@
 新增实机路径时需独立审核证据等级，单次案例不等于通用支持；更改矩阵和测试同步提交。不要把真实个人文件放进仓库，即使 .gitignore 会忽略它们。
 
 维护者先读 `docs/publication-policy.md`，运行 `python -m tools.check_public_tree` 并人工审查 staged diff。历史提交可能长期保留。
+
+## 许可
+
+原创代码和原创文档采用 [MIT License](LICENSE)。仅提交有权授权的原创内容或明确兼容的第三方材料；保留必要的第三方声明，不提交游戏资产或私人证据。
