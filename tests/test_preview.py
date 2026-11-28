@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class PreviewTests(unittest.TestCase):
     def test_all_routes(self):
-        m = json.loads((ROOT/'compatibility.json').read_text())
+        m = json.loads((ROOT/'compatibility.json').read_text(encoding='utf-8'))
         pairs = {(r['source'],r['target']) for r in m['routes']}
         self.assertEqual(pairs, set(itertools.product(m['platforms'],repeat=2)))
         self.assertEqual(len(m['routes']),16)
