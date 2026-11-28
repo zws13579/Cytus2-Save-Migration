@@ -1,6 +1,6 @@
 # Cytus II Universal Save Migration · Agent-first
 
-**v1.0.0-rc.16 — Agent 跨平台存档迁移指南（发布候选）**
+**持续维护的 Agent 跨平台存档迁移指南**
 
 帮助玩家迁移本人已有的 Cytus II 游玩进度，覆盖 Android（TapTap / Google Play）与 iOS（App Store / 侧载）的候选路线。这里提供可复用的技术知识、操作指南与可选诊断工具，不是一键迁移软件，也不是 Rayark 官方项目。
 
@@ -58,6 +58,7 @@ python -m unittest discover -s tests -v
 
 ## 项目状态与贡献
 
-- RC.16 的远程基线已通过 Windows、macOS、Ubuntu 上 Python 3.10 / 3.13 的六组 CI；独立 Agent 场景和普通玩家实际任务尚未验收。详见 [发布状态](docs/release-status.md)、[独立评审](evaluation/README.md)。
+- 直接克隆或读取仓库 `main` 获取最新指南；已有副本可用 `git pull` 更新。需要复现时记录 Git commit，无需等待单独的 Release。
+- 跨平台 CI 覆盖 Windows、macOS、Ubuntu 上 Python 3.10 / 3.13；以当前提交的 Actions 结果为准。独立 Agent 场景和普通玩家实际任务尚未验收。详见 [发布状态](docs/release-status.md)、[独立评审](evaluation/README.md)。
 - [贡献规范](CONTRIBUTING.md) 与 [隐私政策](docs/publication-policy.md)：不要上传个人存档、账号、密钥、整机备份或原始日志。完整验收报告留在本地；公开摘要需人工确认。
 - 版本演进见 [CHANGELOG](CHANGELOG.md)。项目原创代码和文档采用 [MIT License](LICENSE)；第三方游戏、素材及其他第三方权利不在授权范围内。不提供游戏、DLC 或购买权益修改。

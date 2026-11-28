@@ -1,3 +1,9 @@
+# Continuous maintenance
+
+- Use main as the living Agent guide; Git commits provide reproducibility. Separate releases and tags are optional.
+- Record the successful six-job publication-preparation CI baseline and retain all unverified route and independent-evaluation statuses.
+- No changes to migration tools, tests or platform capabilities.
+
 # Release preparation (RC.16)
 
 - Fix a Windows-only UTF-8 decoding error in the compatibility test; all six baseline CI jobs passed.

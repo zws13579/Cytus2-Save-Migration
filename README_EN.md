@@ -1,6 +1,6 @@
 # Cytus II Universal Save Migration · Agent-first
 
-**v1.0.0-rc.16 — Agent-first cross-platform save migration guide (release candidate)**
+**Continuously maintained Agent-first cross-platform save migration guide**
 
 A knowledge base, practical guide and optional diagnostics for moving a player's own Cytus II progress between candidate Android (TapTap / Google Play) and iOS (App Store / sideloaded) routes. This is not a one-click migration utility or an official Rayark project.
 
@@ -58,6 +58,7 @@ Keep real files and session records in a private workspace outside this reposito
 
 ## Status and contributions
 
-- The RC.16 remote baseline passed all six CI jobs across Windows, macOS and Ubuntu with Python 3.10 and 3.13. Independent agent trials and real player task evaluations remain pending. See [release status](docs/release-status.md) and [evaluation protocol](evaluation/README.md).
+- Clone or read the `main` branch for the latest guide; use `git pull` to update an existing clone. Record a Git commit for reproducibility. No separate Release is required.
+- Cross-platform CI covers Windows, macOS and Ubuntu with Python 3.10 and 3.13; check Actions for the commit in use. Independent agent trials and real player task evaluations remain pending. See [release status](docs/release-status.md) and [evaluation protocol](evaluation/README.md).
 - Follow the [contribution guide](CONTRIBUTING.md) and [privacy policy](docs/publication-policy.md). Never publish personal saves, credentials, keys, device backups or raw logs. Keep complete reports local; review minimized summaries before publication.
 - Development history: [CHANGELOG](CHANGELOG.md). Original project code and documentation are licensed under the [MIT License](LICENSE); third-party games, assets and rights are not covered. No game binaries, DLC or purchase-entitlement modification is supplied.
